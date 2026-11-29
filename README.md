@@ -10,9 +10,9 @@ From the perspective of the Dec-POMDP formulation, transfer failures generally a
 
 This survey organizes sim-to-real transfer methods into a taxonomy based on how each approach addresses the sources of mismatch identified in the previous section. Specifically, the literature can be grouped into four broad categories according to the primary mechanism used to reduce the sim-to-real gap: (1) learning policies that are robust to mismatch between simulated and real domains, (2) adapting the simulated domain to more closely match the real domain, (3) adapting policies to the real domain after deployment, and (4) improving the robustness of multi-agent coordination. These approaches differ in both their underlying assumptions and the mismatch categories they are designed to address. The following sections examine each category in detail, while Table 1 provides an overview of the taxonomy, representative methodologies, and their relationship to observation, dynamics, and coordination mismatch.
 
-![Alt Text](https://example.com/image.png)
-
-
+<p align="center">
+  <img src="https://github.com/Sean-Williams-3/Curated-Reference-Repository-for-Sim-to-Real-Transfer-in-Multi-Agent-Reinforcement-Learning/blob/main/figures/Summary.png" width="700">
+</p>
 
 # Learning Policies Robust to Simulated and Real Domain Mismatch
 
