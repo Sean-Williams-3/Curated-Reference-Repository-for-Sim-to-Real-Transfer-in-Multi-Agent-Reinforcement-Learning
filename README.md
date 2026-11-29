@@ -27,18 +27,18 @@ This survey organizes sim-to-real transfer methods into a taxonomy based on how 
 
 # Adapt Simulated Domain to Match Real Domain
 
-***System Identification***: reduces the sim-to-real gap by building an exact mathmatical model of the real domain the incorporating that into the simulation environment.
+***System Identification***: reduces the sim-to-real gap by building an exact mathematical model of the real domain and incorporating that into the simulation environment.
 
 | Paper | Title | Year | BibTeX Key | Contribution |
 |---------|---------|---------|---------|---------|
 | Zhao et al. | [Sim-to-Real Transfer in Deep Reinforcement Learning for Robotics: A Survey](https://ieeexplore.ieee.org/document/9308468) | 2020 | `zhao_sim2real_2020` | A survey of sim-to-real transfer that covers topics of meta-learning, system identification, and domain randomization|
-| Werner et al. | Dynamic Multi-Team Racing: Competitive Driving on 1/10-th Scale Vehicles via Learning in Simulation | 2023 | `werner2023dynamic` | Applied System Identification and CTDE via a decoupled SARSA to a MARL team racing problem set |
+| Werner et al. | [Dynamic Multi-Team Racing: Competitive Driving on 1/10-th Scale Vehicles via Learning in Simulation](https://proceedings.mlr.press/v229/werner23a.html) | 2023 | `werner2023dynamic` | Applied System Identification and CTDE via a decoupled SARSA to a MARL team racing problem set |
 
 ***Domain Adaptation***: Domain adaptation seeks to improve sim-to-real transfer using data sampled from the real domain to explicitly reduce the discrepancy between simulation and reality through learned feature, image, or representation mappings.
 
 | Paper | Title | Year | BibTeX Key | Contribution |
 |---------|---------|---------|---------|---------|
-| Rao et al. | RL-CycleGAN: Reinforcement Learning Aware Simulation-to-Real | 2020 | `Rao2020RLCycleGANRL` | Used a representative example of domain adaptation in Cycle-Consistent Generative Adversarial Networks (CycleGANs) to translate simulated images into realistic images and vice versa while evaluating the ability to retain decision-relevant information. |
+| Rao et al. | [RL-CycleGAN: Reinforcement Learning Aware Simulation-to-Real](https://www.semanticscholar.org/paper/RL-CycleGAN%3A-Reinforcement-Learning-Aware-Rao-Harris/cfb6f6f7a2563aa017c33452a936a2b96b9f7872) | 2020 | `Rao2020RLCycleGANRL` | Used a representative example of domain adaptation in Cycle-Consistent Generative Adversarial Networks (CycleGANs) to translate simulated images into realistic images and vice versa while evaluating the ability to retain decision-relevant information. |
 |Bousmalis et al. |	Using Simulation and Domain Adaptation to Improve Efficiency of Deep Robotic Grasping	| 2018	| `bousmalis2018domain`	| Introduced pixel-level domain adaptation using adversarial image translation to align simulated and real observations for robotic grasping.
 | Carr et al. | Domain Adaptation for Reinforcement Learning on the Atari | 2018 | `Carr2018DomainAF` | Applied Domain Adaptation to a domain transfer problem set via a GAN. Although they used transference between two atari games, it was not directly sim-to-real domain transfer, but showed another example of how domain adaptation can improve domain learning.
 
@@ -82,7 +82,7 @@ This survey organizes sim-to-real transfer methods into a taxonomy based on how 
 |---------|---------|---------|---------|---------|
 |Candela et al. | [Transferring Multi-Agent Reinforcement Learning Policies for Autonomous Driving using Sim-to-Real](https://ieeexplore.ieee.org/document/9981319) | 2022 | `candela2022transferring` | Combined MAPPO with domain randomization to solve transference in duckietown environment |
 | Shi et al. | [MARL Sim2Real Transfer: Merging Physical Reality With Digital Virtuality in Metaverse](https://ieeexplore.ieee.org/document/9993797)e | 2023 | `shi_marl_2023` | Randomized observation variables within MARL sim-to-real transfer and applied a recurrent neural network using an LSTM layer as part of a MADDPG|
-| Werner et al. | Dynamic Multi-Team Racing: Competitive Driving on 1/10-th Scale Vehicles via Learning in Simulation | 2023 | `werner2023dynamic` | Applied System Identification and CTDE via a decoupled SARSA to a MARL team racing problem set
+| Werner et al. | [Dynamic Multi-Team Racing: Competitive Driving on 1/10-th Scale Vehicles via Learning in Simulation](https://proceedings.mlr.press/v229/werner23a.html) | 2023 | `werner2023dynamic` | Applied System Identification and CTDE via a decoupled SARSA to a MARL team racing problem set
 | Rashid et al. | QMIX: Monotonic Value Function Factorisation for Deep Multi-Agent Reinforcement Learning | 2018 | `rashid2018qmix` | Foundational paper that presented QMIX as a an approach to CTDE |
 | Lowe et al. | Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments | 2017 | `lowe2017maddpg` | Introduces MADDPG as an algorithm to address the non-stationary challenge and provide CTDE | 
 
