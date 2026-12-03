@@ -10,7 +10,7 @@ This survey organizes existing sim-to-real transfer methods into a taxonomy base
   <img src="https://github.com/Sean-Williams-3/Curated-Reference-Repository-for-Sim-to-Real-Transfer-in-Multi-Agent-Reinforcement-Learning/blob/main/figures/Summary.png" width="700">
 </p>
 
-# Learning Policies Robust to Simulated and Real Domain Mismatch
+# (1) Learning Policies Robust to Simulated and Real Domain Mismatch
 
 ***Domain Randomization***: introduces variability into the simulator’s observation and transition functions, creating policies that are more robust to mismatch between domains
 
@@ -23,7 +23,7 @@ This survey organizes existing sim-to-real transfer methods into a taxonomy base
 | Samak et al. | [A Scalable and Parallelizable Digital Twin Framework for Sustainable Sim2Real Transition of Multi-Agent Reinforcement Learning Systems](https://arxiv.org/html/2403.10996v2) | 2024 | `samak2024scalable` | Utilized the Proximal Policy Optimization (PPO) algorithm with agents sharing information, combined with domain randomization, and a digital twin. |
 | Peng et al. | [Sim-to-Real Transfer of Robotic Control with Dynamics Randomization](https://ieeexplore.ieee.org/document/8460528) | 2018 | `peng2018sim` | Combined domain randomization to address dynamics mismatch in a single agent puck pushing task |
 
-# Adapt Simulated Domain to Match Real Domain
+# (2) Adapt Simulated Domain to Match Real Domain
 
 ***System Identification***: reduces the sim-to-real gap by building an exact mathematical model of the real domain and incorporating that into the simulation environment.
 
@@ -55,7 +55,7 @@ This survey organizes existing sim-to-real transfer methods into a taxonomy base
 | Samak et al. |  [A Scalable and Parallelizable Digital Twin Framework for Sustainable Sim2Real Transition of Multi-Agent Reinforcement Learning Systems](https://arxiv.org/html/2403.10996v2)  | 2024 | `Samak2024scalable` |Utilized the Proximal Policy Optimization (PPO) algorithm with agents sharing information, combined with domain randomization, and a digital twin.
 | Samak et al. | [Mixed-Reality Digital Twins: Leveraging the Physical and Virtual Worlds for Hybrid Sim2Real Transition of Multi-Agent Reinforcement Learning Policies](https://ieeexplore.ieee.org/document/11091473)| 2026 | `samak2026mixed` |Expanded prior research to increase emphasis and analysis of the digital twin construct.
 
-# Adapt Policy to Real Domain
+# (3) Adapt Policy to Real Domain
 
 ***Meta-Reinforcement Learning***: Meta-Reinforcement Learning (Meta-RL) seeks to learn policies that can rapidly adapt to previously unseen environments using only a small amount of experience. Rather than optimizing performance in a single environment, Meta-RL optimizes the learning process itself by learning to learn, enabling agents to adapt efficiently when confronted with new conditions.
 
@@ -72,7 +72,7 @@ This survey organizes existing sim-to-real transfer methods into a taxonomy base
 |Khetarpal et al. | [Towards Continual Reinforcement Learning: A Review and Perspectives](https://www.jair.org/index.php/jair/article/view/13673/26878) | 2022 | `khetarpal2022jair-continual` | Provides a survey of existing research surrounding continual learning and Meta-RL|
 |Schwarz et al.|[Progress & Compress: A Scalable Framework for Continual Learning](https://proceedings.mlr.press/v80/schwarz18a/schwarz18a.pdf)|2018|`schwarz2018progress`|proposed the use of a two-component process whereby a knowledge base was retained, capable of solving previously encountered problems. That is then connected to an active column employed to efficiently learn the current task. After the active column learns the task, it is distilled into the knowledge base while protecting previous skills. |
 
-# Robust Coordination
+# (4) Robust Coordination
 
 ***Centralized Training with Decentralized Execution (CTDE)***: allowing agents access to centralized information during training while restricting execution to local observations at deployment. 
 
