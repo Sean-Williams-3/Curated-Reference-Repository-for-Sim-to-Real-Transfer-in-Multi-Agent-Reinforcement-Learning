@@ -57,7 +57,7 @@ This survey organizes sim-to-real transfer methods into a taxonomy based on how 
 | Paper | Title | Year | BibTeX Key | Contribution |
 |---------|---------|---------|---------|---------|
 | Samak et al. |  [A Scalable and Parallelizable Digital Twin Framework for Sustainable Sim2Real Transition of Multi-Agent Reinforcement Learning Systems](https://arxiv.org/html/2403.10996v2)  | 2024 | `Samak2024scalable` |Utilized the Proximal Policy Optimization (PPO) algorithm with agents sharing information, combined with domain randomization, and a digital twin.
-| Samak et al. | Mixed-Reality Digital Twins: Leveraging the Physical and Virtual Worlds for Hybrid Sim2Real Transition of Multi-Agent Reinforcement Learning Policies | 2026 | `samak2026mixed` |Expanded prior research to increase emphasis and analysis of digital twin construct.
+| Samak et al. | [Mixed-Reality Digital Twins: Leveraging the Physical and Virtual Worlds for Hybrid Sim2Real Transition of Multi-Agent Reinforcement Learning Policies](https://ieeexplore.ieee.org/document/11091473)| 2026 | `samak2026mixed` |Expanded prior research to increase emphasis and analysis of the digital twin construct.
 
 # Adapt Policy to Real Domain
 
@@ -73,8 +73,8 @@ This survey organizes sim-to-real transfer methods into a taxonomy based on how 
 
 | Paper | Title | Year | BibTeX Key | Contribution |
 |---------|---------|---------|---------|---------|
-|Khetarpal et al. | Towards Continual Reinforcement Learning: A Review and Perspectives | 2022 | `khetarpal2022jair-continual` | Provides a survey of existing research surrounding continual learning and Meta-RL|
-|Schwarz et al.|Progress & Compress: A Scalable Framework for Continual Learning|2018|`schwarz2018progress`|proposed the use of a two component process whereby a knowledge based was retained capabile fo solving previously encountered problems. That is then connected to a active column employed to efficiently learn the current task. After the active column learns the task, it is distilled to the knowledge base while ensuring protection of previous skills. |
+|Khetarpal et al. | [Towards Continual Reinforcement Learning: A Review and Perspectives](https://www.jair.org/index.php/jair/article/view/13673/26878) | 2022 | `khetarpal2022jair-continual` | Provides a survey of existing research surrounding continual learning and Meta-RL|
+|Schwarz et al.|[Progress & Compress: A Scalable Framework for Continual Learning](https://proceedings.mlr.press/v80/schwarz18a/schwarz18a.pdf)|2018|`schwarz2018progress`|proposed the use of a two-component process whereby a knowledge base was retained, capable of solving previously encountered problems. That is then connected to an active column employed to efficiently learn the current task. After the active column learns the task, it is distilled into the knowledge base while protecting previous skills. |
 
 # Robust Coordination
 
@@ -85,13 +85,13 @@ This survey organizes sim-to-real transfer methods into a taxonomy based on how 
 |Candela et al. | [Transferring Multi-Agent Reinforcement Learning Policies for Autonomous Driving using Sim-to-Real](https://ieeexplore.ieee.org/document/9981319) | 2022 | `candela2022transferring` | Combined MAPPO with domain randomization to solve transference in duckietown environment |
 | Shi et al. | [MARL Sim2Real Transfer: Merging Physical Reality With Digital Virtuality in Metaverse](https://ieeexplore.ieee.org/document/9993797)e | 2023 | `shi_marl_2023` | Randomized observation variables within MARL sim-to-real transfer and applied a recurrent neural network using an LSTM layer as part of a MADDPG|
 | Werner et al. | [Dynamic Multi-Team Racing: Competitive Driving on 1/10-th Scale Vehicles via Learning in Simulation](https://proceedings.mlr.press/v229/werner23a.html) | 2023 | `werner2023dynamic` | Applied System Identification and CTDE via a decoupled SARSA to a MARL team racing problem set
-| Rashid et al. | QMIX: Monotonic Value Function Factorisation for Deep Multi-Agent Reinforcement Learning | 2018 | `rashid2018qmix` | Foundational paper that presented QMIX as a an approach to CTDE |
-| Lowe et al. | Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments | 2017 | `lowe2017maddpg` | Introduces MADDPG as an algorithm to address the non-stationary challenge and provide CTDE | 
+| Rashid et al. | [QMIX: Monotonic Value Function Factorisation for Deep Multi-Agent Reinforcement Learning](https://proceedings.mlr.press/v80/rashid18a/rashid18a.pdf) | 2018 | `rashid2018qmix` | Foundational paper that presented QMIX as a an approach to CTDE |
+| Lowe et al. | [Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments](https://arxiv.org/abs/1706.02275) | 2017 | `lowe2017maddpg` | Introduces MADDPG as an algorithm to address the non-stationary challenge and provide CTDE | 
 
 ***Graph Neural Networks***: Graph Neural Networks (GNNs) provide an alternative approach to coordination by explicitly modeling relationships between agents. Rather than treating agents as independent entities, GNNs represent a multi-agent system as a graph in which agents are nodes and interactions between agents are represented as edges.
 
 | Paper | Title | Year | BibTeX Key | Contribution |
 |---------|---------|---------|---------|---------|
-| Wu et al. | A Comprehensive Survey on Graph Neural Networks | 2021 | `wu2021comprehensive` | Comprehensive survey of graph neural network architectures and message passing techniques. |
-| Jiang et al. | Graph Convolutional Reinforcement Learning | 2020 | `jiang2020dgn` | Applies graph convolution to multi-agent coordination. |
-| Ding et al. | Deep Implicit Coordination Graphs | 2020 | `ding2020dicg` | Learns latent coordination structures among agents. |
+| Wu et al. | [A Comprehensive Survey on Graph Neural Networks](https://ieeexplore.ieee.org/document/9046288) | 2021 | `wu2021comprehensive` | Comprehensive survey of graph neural network architectures and message passing techniques. |
+| Jiang et al. | [Graph Convolutional Reinforcement Learning](https://arxiv.org/abs/1810.09202) | 2020 | `jiang2020dgn` | Applies graph convolution to multi-agent coordination. |
+| Ding et al. | [Deep Implicit Coordination Graphs](https://www.semanticscholar.org/paper/Deep-Implicit-Coordination-Graphs-for-Multi-agent-Li-Gupta/9cc24deaca99010e7661cab7e32e3d30247a2a80) | 2020 | `ding2020dicg` | Learns latent coordination structures among agents. |
