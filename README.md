@@ -19,8 +19,8 @@ This survey organizes existing sim-to-real transfer methods into a taxonomy base
 | Shi et al. | [MARL Sim2Real Transfer: Merging Physical Reality With Digital Virtuality in Metaverse](https://ieeexplore.ieee.org/document/9993797) | 2023 | `shi_marl_2023` | Randomized observation variables within MARL sim-to-real transfer and applied a recurrent neural network using an LSTM layer as part of a MADDPG|
 |Candela et al. | [Transferring Multi-Agent Reinforcement Learning Policies for Autonomous Driving using Sim-to-Real](https://ieeexplore.ieee.org/document/9981319) | 2022 | `candela2022transferring` | Combined MAPPO with domain randomization to solve transference in duckietown environment | 
 | Zhao et al. | [Sim-to-Real Transfer in Deep Reinforcement Learning for Robotics: A Survey](https://ieeexplore.ieee.org/document/9308468) | 2020 | `zhao_sim2real_2020` | A survey of sim-to-real transfer that covers topics of meta-learning, system identification, and domain randomization|
-| Tobin et al. | [Domain randomization for transferring deep neural networks from simulation to the real world](https://ieeexplore.ieee.org/document/8202133) | 2017 | `8202133` | Applied domain randomization to a computer vision challenge in robotics | 
-| Samak et al. | [A Scalable and Parallelizable Digital Twin Framework for Sustainable Sim2Real Transition of Multi-Agent Reinforcement Learning Systems](https://arxiv.org/html/2403.10996v2) | 2024 | `samak2024scalable` | Utilized the Proximal Policy Optimization (PPO) algorithm with agents sharing information, combined with domain randomization and a digital twin. |
+| Tobin et al. | [Domain randomization for transferring deep neural networks from simulation to the real world](https://ieeexplore.ieee.org/document/8202133) | 2017 | `tobin2017domain` | Applied domain randomization to a computer vision challenge in robotics | 
+| Samak et al. | [Mixed-Reality Digital Twins: Leveraging the Physical and Virtual Worlds for Hybrid Sim2Real Transition of Multi-Agent Reinforcement Learning Policies](https://ieeexplore.ieee.org/document/11091473)| 2026 | `samak2026mixed` |Expanded prior research to increase emphasis and analysis of the digital twin construct.
 | Peng et al. | [Sim-to-Real Transfer of Robotic Control with Dynamics Randomization](https://ieeexplore.ieee.org/document/8460528) | 2018 | `peng2018sim` | Combined domain randomization to address dynamics mismatch in a single-agent puck-pushing task |
 
 # (2) Adapt Simulated Domain to Match Real Domain
@@ -55,7 +55,6 @@ This survey organizes existing sim-to-real transfer methods into a taxonomy base
 
 | Paper | Title | Year | BibTeX Key | Contribution |
 |---------|---------|---------|---------|---------|
-| Samak et al. |  [A Scalable and Parallelizable Digital Twin Framework for Sustainable Sim2Real Transition of Multi-Agent Reinforcement Learning Systems](https://arxiv.org/html/2403.10996v2)  | 2024 | `Samak2024scalable` |Utilized the Proximal Policy Optimization (PPO) algorithm with agents sharing information, combined with domain randomization, and a digital twin.
 | Samak et al. | [Mixed-Reality Digital Twins: Leveraging the Physical and Virtual Worlds for Hybrid Sim2Real Transition of Multi-Agent Reinforcement Learning Policies](https://ieeexplore.ieee.org/document/11091473)| 2026 | `samak2026mixed` |Expanded prior research to increase emphasis and analysis of the digital twin construct.
 
 # (3) Adapt Policy to Real Domain
@@ -94,5 +93,5 @@ This survey organizes existing sim-to-real transfer methods into a taxonomy base
 | Paper | Title | Year | BibTeX Key | Contribution |
 |---------|---------|---------|---------|---------|
 | Wu et al. | [A Comprehensive Survey on Graph Neural Networks](https://ieeexplore.ieee.org/document/9046288) | 2021 | `wu2021comprehensive` | Comprehensive survey of graph neural network architectures and message passing techniques. |
-| Jiang et al. | [Graph Convolutional Reinforcement Learning](https://arxiv.org/abs/1810.09202) | 2020 | `jiang2020dgn` | Applies graph convolution to multi-agent coordination. |
-| Ding et al. | [Deep Implicit Coordination Graphs](https://www.semanticscholar.org/paper/Deep-Implicit-Coordination-Graphs-for-Multi-agent-Li-Gupta/9cc24deaca99010e7661cab7e32e3d30247a2a80) | 2020 | `ding2020dicg` | Learns latent coordination structures among agents. |
+| Jiang et al. | [Graph Convolutional Reinforcement Learning](https://arxiv.org/abs/1810.09202) | 2020 | `Jiang2018GraphCR` | Applies graph convolution to multi-agent coordination. |
+| Li et al. | [Deep Implicit Coordination Graphs](https://www.semanticscholar.org/paper/Deep-Implicit-Coordination-Graphs-for-Multi-agent-Li-Gupta/9cc24deaca99010e7661cab7e32e3d30247a2a80) | 2020 | `Li2020DeepIC` | Learns latent coordination structures among agents. |
